@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "PLAI TH02 - Course API",
+    "slug": "plai-th02-course-api",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.plai.reference.th02"
+    }
+  }
+}
